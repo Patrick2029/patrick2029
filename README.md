@@ -29,5 +29,6 @@
 | Repositório | Foco do Estudo / Entrega | Ferramentas |
 | :--- | :--- | :--- |
 | **[Gererando um podcast profissional com IA](https://github.com/Patrick2029/DIO_podcast_com_IA)** | Programação, dados e inteligência artificial de forma aplicada. | `Github`, `Prompt Engineer` |
+| **[Treinando IA de aprendizagem](https://github.com/Patrick2029/dio_treinando_IA_de_aprendizagem)** | Programação, dados e inteligência artificial de forma aplicada. | `NotebookLLM`, `Prompt Engineer` |
 
 ---
