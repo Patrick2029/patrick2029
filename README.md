@@ -28,6 +28,6 @@
 
 | Repositório | Foco do Estudo / Entrega | Ferramentas |
 | :--- | :--- | :--- |
-| **[Treinando uma IA de aprendizagem](https://github.com/pejota2027/DIO-treinando-uma-IA-de-aprendizagem)** | Programação, dados e inteligência artificial de forma aplicada. | `NotebookLLM`, `Github`, `Prompt Engineer` |
+| **[Gererando um podcast profissional com IA](https://github.com/Patrick2029/DIO_podcast_com_IA)** | Programação, dados e inteligência artificial de forma aplicada. | `Github`, `Prompt Engineer` |
 
 ---
